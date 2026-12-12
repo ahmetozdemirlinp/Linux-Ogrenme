@@ -1,2 +1,3 @@
 Merhaba Linux, öğrenmeye başlıyorum.
 Bu benim ikinci Linux komutum.
+Bugün Git öğrenmeye başladım.
