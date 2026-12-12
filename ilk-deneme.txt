@@ -2,3 +2,4 @@ Merhaba Linux, öğrenmeye başlıyorum.
 Bu benim ikinci Linux komutum.
 Bugün Git öğrenmeye başladım.
 Bugün ilk projemi GitHub'a gönderdim.
+Bu satır yalnızca denemeler dalında.
